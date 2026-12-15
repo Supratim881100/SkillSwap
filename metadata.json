@@ -1,0 +1,6 @@
+{
+  "name": "SkillSwap",
+  "description": "SkillSwap — Teach What You Know. Learn What You Love. Peer-to-peer skill exchange platform powered by time credits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
